@@ -3,18 +3,60 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mi primer proyecto con Claude Code</title>
+  <title>Monthly Insights</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Quicksand:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <div class="container">
     <div class="card">
-      <div class="badge">Claude Code</div>
-      <h1>Mi primer proyecto con Claude Code</h1>
-      <p class="status">
-        <span class="dot"></span>
-        Claude Code está funcionando correctamente
-      </p>
+      <h1 class="title">Monthly Insights</h1>
+
+      <div class="donut-wrap">
+        <div class="donut">
+          <div class="donut-hole">
+            <span>Spending</span>
+          </div>
+        </div>
+      </div>
+
+      <ul class="legend">
+        <li>
+          <span class="legend-dot food"></span>
+          <span class="legend-label">🍔 Food</span>
+          <span class="legend-value">$420</span>
+        </li>
+        <li>
+          <span class="legend-dot transport"></span>
+          <span class="legend-label">🚗 Transport</span>
+          <span class="legend-value">$180</span>
+        </li>
+        <li>
+          <span class="legend-dot entertainment"></span>
+          <span class="legend-label">🎬 Entertainment</span>
+          <span class="legend-value">$95</span>
+        </li>
+        <li>
+          <span class="legend-dot others"></span>
+          <span class="legend-label">🛍️ Others</span>
+          <span class="legend-value">$60</span>
+        </li>
+      </ul>
+
+      <div class="streak-box">
+        <span class="streak-tag">Top 3!</span>
+        <p class="streak-label">Budget Streak</p>
+        <p class="streak-number">12</p>
+        <p class="streak-sub">days!</p>
+        <div class="progress-track">
+          <div class="progress-fill"></div>
+        </div>
+      </div>
     </div>
   </div>
 </body>
